@@ -1,0 +1,8 @@
+# Pinned to the versions used for training on Kaggle (TF 2.20.0 / Keras 3.13.2)
+# Needs Python 3.9 - 3.13 (NOT 3.14). On Windows the plain "tensorflow" package is CPU-only anyway.
+tensorflow==2.20.0
+keras==3.13.2
+gradio>=4.44
+numpy>=1.26
+pillow
+matplotlib
